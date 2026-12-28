@@ -53,11 +53,11 @@
     }
   ],
   "preview": {
-    "description": "A 57-second 9:16 film of the Grand Canyon being cut, made entirely in code: terrain, water, light and sound, with every fact on screen.",
+    "description": "A 48-second 9:16 film of the Grand Canyon being cut, made entirely in code: terrain, water, light and sound, with every fact on screen.",
     "video": {
       "src": "media/preview.mp4",
       "poster": "media/poster.png",
-      "caption": "The finished film, scaled down for the web; nothing else changed."
+      "caption": "The finished film without its closing advert card, scaled down for the web."
     }
   },
   "recipe": {
