@@ -65,11 +65,11 @@
     }
   ],
   "preview": {
-    "description": "A 59-second 9:16 cartoon lesson on the Tacoma Narrows Bridge collapse, made entirely in code: characters, 3D world, voice timing, sound and score.",
+    "description": "A 56-second 9:16 cartoon lesson on the Tacoma Narrows Bridge collapse, made entirely in code: characters, 3D world, voice timing, sound and score.",
     "video": {
       "src": "media/preview.mp4",
       "poster": "media/poster.png",
-      "caption": "The finished film, scaled down for the web; nothing else changed."
+      "caption": "The finished film without the closing card the brief asked for, scaled down for the web."
     }
   },
   "recipe": {
