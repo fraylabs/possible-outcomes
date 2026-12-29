@@ -34,7 +34,8 @@
       "Rebuilt by Possible from the session log: every step prompt is the exact message sent; tool outputs are omitted.",
       "Render commands were run unchanged by the person giving the brief, and the files were put back in the same paths.",
       "One hand-back message was stopped within a minute because its wording was unclear, and re-sent; only the re-sent version is shown.",
-      "After delivery, Possible changed one word in the film's source (\"Get the agents that make these.\" became \"Get the skills that make these.\") and re-ran the skill's own final render command. No other frame, sound or setting changed; the brief and the run's files still show the original word."
+      "After delivery, Possible changed one word in the film's source (\"Get the agents that make these.\" became \"Get the skills that make these.\") and re-ran the skill's own final render command. No other frame, sound or setting changed; the brief and the run's files still show the original word.",
+      "On 30 December 2026 Possible swapped one picture and its caption and rendered the film again. The first film credited a falling-sand game to the Browser Game Maker skill. That game was made before the skill existed. Its place is now taken by a frame from the Grand Canyon film, which the Procedural Film Maker skill did make."
     ],
     "agent": {
       "name": "Claude Code"
@@ -128,7 +129,7 @@
     {
       "type": "image",
       "src": "artifacts/contact-sheet-states.png",
-      "label": "Round 3 contact sheet",
+      "label": "Contact sheet of the finished film",
       "format": "png"
     }
   ],
@@ -137,7 +138,7 @@
     "video": {
       "src": "media/preview.mp4",
       "poster": "media/poster-15s.png",
-      "caption": "The finished film. One word was changed after delivery: \"agents\" became \"skills\"."
+      "caption": "The finished film. After delivery we changed one word and one of the four results shown."
     }
   }
 }

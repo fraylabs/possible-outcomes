@@ -57,3 +57,25 @@ The skill's own `bash render.sh final` was run again on the edited source. Its s
 | Panels land on their bar frame (decoded) | PASS | 13/13 on the expected frame |
 | Render time | INFO | 30.9 s for 1740 frames on 7 workers (0.124 s per frame per worker); file 5.2 MB |
 
+## After one result was swapped (30 December 2026)
+
+A falling-sand game had the wrong skill's name on it. A frame of the Grand Canyon film took its place and `bash render.sh final` was run again. In the source frames:
+
+| Check | Result | Measured |
+|---|---|---|
+| Real outputs shown untinted and whole | PASS | canyon.png: shift 0.14, mean ΔE76 0.91, PSNR 37.04 dB; two-angle-phone-stand.png: shift 0.06, mean ΔE76 0.19, PSNR 45.05 dB; bakery-deck.png: shift 0.02, mean ΔE76 1.04, PSNR 25.5 dB; ant-colony-sandbox.png: shift 0.12, mean ΔE76 0.56, PSNR 37.29 dB |
+
+The checks on the film now shown here:
+
+| Check | Result | Measured |
+|---|---|---|
+| RGB to YUV setting, chosen by measuring a brand-colour strip | INFO | default rounding (round 3): worst ΔE2000 2.16; accurate_rnd: worst ΔE2000 1.17; accurate_rnd+full_chroma_int: worst ΔE2000 1.17; accurate_rnd+full_chroma_int, untagged (fallback if setparams is missing): worst ΔE2000 1.17. Used: accurate_rnd |
+| Frame count / duration | PASS | 1740 frames = 58.000 s (expected 1740) |
+| Audio and video durations match | PASS | audio minus video 5.3 ms |
+| Decoded audio loudness, peak, clipping | PASS | -14.02 LUFS, -1.55 dBTP, 0 clipped samples |
+| Audio hits vs timeline events (decoded AAC) | PASS | worst 1.3 ms over 17 hits |
+| Brand colour after H.264 / yuv420p | PASS | worst panel ΔE2000 1.17, worst text ΔE2000 1.17 |
+| Real outputs after encode | PASS | canyon.png: shift 0.33; two-angle-phone-stand.png: shift 0.08; bakery-deck.png: shift 0.89; ant-colony-sandbox.png: shift 0.31 |
+| Decoded frames vs source frames | PASS | PSNR min 42.2 dB, median 47.47 dB over 24 states |
+| Panels land on their bar frame (decoded) | PASS | 13/13 on the expected frame |
+| Render time | INFO | 52.7 s for 1740 frames on 3 workers (0.091 s per frame per worker); file 5.7 MB |

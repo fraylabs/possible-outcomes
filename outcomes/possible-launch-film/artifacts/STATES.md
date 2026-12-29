@@ -1,5 +1,7 @@
 # Possible launch film: rules and states
 
+> This is the plan as the skill wrote it. On 30 December 2026 the falling-sand game in S03 was swapped for a frame of the Grand Canyon film, under Procedural Film Maker.
+
 ## Facts (from BRIEF.md, read only)
 - Copy, used word for word and nowhere else: "See what AI can make." / "Get the agents that make these." / the nine agent names / "Each one is a skill you download once and run in your own Claude Code or Codex." / "US$19 each." / last line "See what AI can make. possible.sh".
 - Wordmark: text "possible.sh", Manrope ExtraBold 800, tracking -0.06em, "possible" #201f1c, ".sh" #ed6a4b. No image logo exists, so none is drawn.
