@@ -1,9 +1,9 @@
 # Possible launch film: rules and states
 
-> This is the plan as the skill wrote it. On 30 December 2026 the falling-sand game in S03 was swapped for a frame of the Grand Canyon film, under Procedural Film Maker.
+> This is the plan as the skill wrote it. On 30 December 2026 the falling-sand game in S03 was swapped for a frame of the Grand Canyon film, under Procedural Film Maker. The same day the price became US$49 for all nine, and Learnt the Hard Way took the place of Customer Profiler in the list; both are updated below.
 
 ## Facts (from BRIEF.md, read only)
-- Copy, used word for word and nowhere else: "See what AI can make." / "Get the agents that make these." / the nine agent names / "Each one is a skill you download once and run in your own Claude Code or Codex." / "US$19 each." / last line "See what AI can make. possible.sh".
+- Copy, used word for word and nowhere else: "See what AI can make." / "Get the agents that make these." / the nine agent names / "Each one is a skill you download once and run in your own Claude Code or Codex." / "US$49 for all nine." / last line "See what AI can make. possible.sh".
 - Wordmark: text "possible.sh", Manrope ExtraBold 800, tracking -0.06em, "possible" #201f1c, ".sh" #ed6a4b. No image logo exists, so none is drawn.
 - Palette: background #faf7f1, text #201f1c, accent #ed6a4b, muted #77716a, green #477a56. No other colours appear in the film, apart from the pixels of the real outputs themselves.
 - Real outputs from possible.sh (ref/, supplied by the user, with the agent that made each): falling-sand-sandbox.png and ant-colony-sandbox.png (Browser Game Maker), two-angle-phone-stand.png (Prototype Engineer), bakery-deck.png (Deck Maker). The launch-kit image was withdrawn by the user (it carries old copy) and must not appear; the Launch Marketer card stays, as one of the nine names. Shown whole, unaltered, scaled only; the row of thumbnails is a centre crop of each. No other product screen exists, so none is drawn.
@@ -40,7 +40,7 @@
 | S19 | 35.600 | #faf7f1 | "Each one is / a skill you / download once" set. |
 | S20 | 39.000 | #faf7f1 | Full sentence in seven lines; "Claude Code" and "Codex." in accent. Held to 41.6. |
 | — | 41.6 to 42.0 | | Ink panel rises, lands on 42.000 with the drop. |
-| S21 | 44.000 | #201f1c | "US$19" in accent at 313 px, "each." in #faf7f1. |
+| S21 | 44.000 | #201f1c | "US$49" in accent at 313 px, "for all" and "nine." in #faf7f1. |
 | — | 47.6 to 48.0 | | Background panel drops from the top, lands 48.000. |
 | S22 | 49.200 | #faf7f1 | "See what / AI can / make." set at 200 px. |
 | S23 | 53.000 | #faf7f1 | Claim plus wordmark "possible.sh" at 180 px: the exact last line. |

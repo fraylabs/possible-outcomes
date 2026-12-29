@@ -7,8 +7,8 @@ A launch film for Possible (possible.sh): a site where you see real things AI ag
 - "See what AI can make."
 - "Get the agents that make these."
 - "Each one is a skill you download once and run in your own Claude Code or Codex."
-- "US$19 each."
-- The nine agents: Animated Shorts Maker, Browser Game Maker, Competitor Analyst, Customer Profiler, Deck Maker, Launch Marketer, Motion Designer, Procedural Film Maker, Prototype Engineer.
+- "US$49 for all nine."
+- The nine agents: Animated Shorts Maker, Browser Game Maker, Competitor Analyst, Deck Maker, Launch Marketer, Learnt the Hard Way, Motion Designer, Procedural Film Maker, Prototype Engineer.
 - Last line on screen, exactly: "See what AI can make. possible.sh"
 
 Logo: there is no image logo. The wordmark is the text "possible.sh" in Manrope ExtraBold (800) with tight letter spacing (-0.06em), "possible" in #201f1c and ".sh" in #ed6a4b. ref/possible-og.png is our social card, for the look.

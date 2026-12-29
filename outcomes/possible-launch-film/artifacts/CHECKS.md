@@ -57,15 +57,18 @@ The skill's own `bash render.sh final` was run again on the edited source. Its s
 | Panels land on their bar frame (decoded) | PASS | 13/13 on the expected frame |
 | Render time | INFO | 30.9 s for 1740 frames on 7 workers (0.124 s per frame per worker); file 5.2 MB |
 
-## After one result was swapped (30 December 2026)
+## After the film was changed (30 December 2026)
 
-A falling-sand game had the wrong skill's name on it. A frame of the Grand Canyon film took its place and `bash render.sh final` was run again. In the source frames:
+A falling-sand game had the wrong skill's name on it, so a frame of the Grand Canyon film took its place. Then the price became US$49 for all nine, and Learnt the Hard Way took the place of Customer Profiler in the list. `bash render.sh final` was run again each time. In the source frames of the film now shown here:
 
 | Check | Result | Measured |
 |---|---|---|
+| Copy on screen equals the brief, scene by scene | PASS | 27 scenes compared; words not in the brief: none |
+| All copy inside safe area x 60..1020, y 120..1640 | PASS | 0 violations |
+| Lines colliding | PASS | 0 overlaps |
 | Real outputs shown untinted and whole | PASS | canyon.png: shift 0.14, mean ΔE76 0.91, PSNR 37.04 dB; two-angle-phone-stand.png: shift 0.06, mean ΔE76 0.19, PSNR 45.05 dB; bakery-deck.png: shift 0.02, mean ΔE76 1.04, PSNR 25.5 dB; ant-colony-sandbox.png: shift 0.12, mean ΔE76 0.56, PSNR 37.29 dB |
 
-The checks on the film now shown here:
+In the finished file:
 
 | Check | Result | Measured |
 |---|---|---|
@@ -76,6 +79,6 @@ The checks on the film now shown here:
 | Audio hits vs timeline events (decoded AAC) | PASS | worst 1.3 ms over 17 hits |
 | Brand colour after H.264 / yuv420p | PASS | worst panel ΔE2000 1.17, worst text ΔE2000 1.17 |
 | Real outputs after encode | PASS | canyon.png: shift 0.33; two-angle-phone-stand.png: shift 0.08; bakery-deck.png: shift 0.89; ant-colony-sandbox.png: shift 0.31 |
-| Decoded frames vs source frames | PASS | PSNR min 42.2 dB, median 47.47 dB over 24 states |
+| Decoded frames vs source frames | PASS | PSNR min 42.19 dB, median 47.47 dB over 24 states |
 | Panels land on their bar frame (decoded) | PASS | 13/13 on the expected frame |
-| Render time | INFO | 52.7 s for 1740 frames on 3 workers (0.091 s per frame per worker); file 5.7 MB |
+| Render time | INFO | 50.8 s for 1740 frames on 3 workers (0.088 s per frame per worker); file 5.7 MB |
